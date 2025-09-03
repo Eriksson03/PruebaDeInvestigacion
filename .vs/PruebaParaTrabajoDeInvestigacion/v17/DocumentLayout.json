@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eriks\\Desktop\\PruebaParaTrabajoDeInvestigacion\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9F11E5F1-606D-4A4C-9C58-36D0756AECE5}|PruebaParaTrabajoDeInvestigacion\\PruebaParaTrabajoDeInvestigacion.csproj|c:\\users\\eriks\\desktop\\pruebaparatrabajodeinvestigacion\\pruebaparatrabajodeinvestigacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9F11E5F1-606D-4A4C-9C58-36D0756AECE5}|PruebaParaTrabajoDeInvestigacion\\PruebaParaTrabajoDeInvestigacion.csproj|solutionrelative:pruebaparatrabajodeinvestigacion\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\eriks\\Desktop\\PruebaParaTrabajoDeInvestigacion\\PruebaParaTrabajoDeInvestigacion\\Program.cs",
+              "RelativeDocumentMoniker": "PruebaParaTrabajoDeInvestigacion\\Program.cs",
+              "ToolTip": "C:\\Users\\eriks\\Desktop\\PruebaParaTrabajoDeInvestigacion\\PruebaParaTrabajoDeInvestigacion\\Program.cs",
+              "RelativeToolTip": "PruebaParaTrabajoDeInvestigacion\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-03T04:10:42.676Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
